@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798755428|2235755';
+const CACHE_VERSION = '1798879474|2366053';
 /** @type {string} */
 const CACHE_PREFIX = 'CardForge-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
